@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover.jpg", "query": "?shot=cover&seed=EMBER-1" },
+  { "name": "02-title.jpg", "query": "?shot=title&seed=EMBER-1" },
+  { "name": "03-bell-toll.jpg", "query": "?shot=bell&seed=EMBER-1" },
+  { "name": "04-dawn-door.jpg", "query": "?shot=door&seed=EMBER-1" }
+]
